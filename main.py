@@ -1,5 +1,7 @@
 import streamlit as st
 
+st.title("2025 Gelir Vergisi Hesaplama")
+
 bordro = st.checkbox("Bordro")
 gelir= st.number_input("Yıllık Brüt Gelirinizi Giriniz")
 
@@ -46,3 +48,4 @@ st.write("Yıllık Gelir",gelir,
          "Toplam Vergi",vergi)
 
 ##  pip freeze > requirements.txt   --- versionların dosyaya yazılması için terminale yazılacak komut
+
